@@ -2,17 +2,17 @@
 
 My planned roadmap is as follows:
 
-## v0.1 (released)
+## v0.1 (deprecated)
 
 Derivatives of functions of any number of dimensions and any accuracy order on equidistant
 cartesian grids.
 
-## v0.2 (latest release)
+## v0.2 (deprecated)
 
 Combine derivatives to form general linear differential operators, i.e. linear
 combinations of derivatives with constant or variable coefficients.
 
-## v0.3 (TODO)
+## v0.3 (latest release)
 
 Allow differentiation on cartesian grids with non-uniform grid spacing.
 
