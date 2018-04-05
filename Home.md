@@ -8,6 +8,10 @@ Allow differentiation on cartesian grids with non-uniform grid spacing.
 
 ### v0.4 (TODO)
 
+Implement vector differential operators, general and standard ones.
+
+### v0.5 (TODO)
+
 Based on given grid, recommend and perform local grid refinements or coarsening.
 
 ## History
