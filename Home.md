@@ -2,15 +2,15 @@
 
 My planned roadmap is as follows:
 
-### v0.3 (latest release)
+### v0.4 (Latest release)
 
-Allow differentiation on cartesian grids with non-uniform grid spacing.
-
-### v0.4 (TODO)
-
-Implement vector differential operators, general and standard ones.
+Implement standard vector differential operators.
 
 ### v0.5 (TODO)
+
+Generalized vector differential operators.
+
+### v0.6 (TODO)
 
 Based on given grid, recommend and perform local grid refinements or coarsening.
 
@@ -25,4 +25,8 @@ cartesian grids.
 
 Combine derivatives to form general linear differential operators, i.e. linear
 combinations of derivatives with constant or variable coefficients.
+
+### v0.3 (deprecated)
+
+Allow differentiation on cartesian grids with non-uniform grid spacing.
 
